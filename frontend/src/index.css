@@ -75,7 +75,7 @@ body {
 }
 
 .animated-gradient {
-    background: linear-gradient(329deg, #252c93, #020203);
+    background: linear-gradient(329deg, #ffffff, #020203);
     background-size: 300% 300%;
     animation: animated-gradient 13s ease infinite;
 

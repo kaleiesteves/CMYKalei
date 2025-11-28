@@ -47,30 +47,30 @@ export function Header({
                     <CardDescription className="text-center ml-2">
                         {qualification}
                     </CardDescription>
-                    <CardFooter className="w-full flex flex-col gap-4 items-stretch">
+                    <CardFooter className="w-full flex flex-row gap-4 items-stretch">
                         <Button
-                            variant="default"
+                            variant="ghost"
                             size="lg"
-                            className="!no-underline w-full"
+                            className="!no-underline"
                             href="https://www.instagram.com/cmykalei/"
                             target="_blank">
-                            <InstagramLogoIcon className="size-4 mr-1" /> Instagram
+                            <InstagramLogoIcon className="size-4 mr-1" />
                         </Button>
                         <Button
-                            variant="default"
+                            variant="ghost"
                             size="lg"
-                            className="!no-underline w-full"
+                            className="!no-underline"
                             href="https://github.com/cmykalei"
                             target="_blank">
-                            <GitHubLogoIcon className="size-4 mr-1" /> GitHub
+                            <GitHubLogoIcon className="size-4 mr-1" />
                         </Button>
                         <Button
-                            variant="default"
+                            variant="ghost"
                             size="lg"
-                            className="!no-underline w-full"
+                            className="!no-underline"
                             href="https://www.linkedin.com/in/cmykalei/"
                             target="_blank">
-                            <LinkedInLogoIcon className="size-4 mr-1" /> LinkedIn
+                            <LinkedInLogoIcon className="size-4 mr-1" />
                         </Button>
                     </CardFooter>
                 </CardContent>
