@@ -2,8 +2,9 @@
 import { Header } from '@/components/ui/Header';
 function App() {
     return (<div className="app-grid">
-      <Header greeting="Hi" name="Kalei" qualification="Bachelor of Computer Science, University of Waikato, NZ" disclaimer="Still undergrad, so Memoji placeholder 🤭" flex="col" size="medium"/>
-
+      <div className="min-h-screen flex items-center justify-center">
+        <Header greeting="Hi" name="Kalei" qualification="Bachelor of Computer Science, University of Waikato, NZ" disclaimer="Still undergrad, so Memoji placeholder 🤭" flex="col" size="medium"/>
+      </div>
       <footer className="footer" role="contentinfo" aria-label="Social links">
         <div className="link-row">
         <a href="https://github.com/cmykalei" target="_blank" rel="noopener noreferrer" aria-label="GitHub: @cmykalei" title="GitHub">
