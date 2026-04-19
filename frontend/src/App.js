@@ -9,7 +9,6 @@ function App() {
         <a href="https://github.com/cmykalei" target="_blank" rel="noopener noreferrer" aria-label="GitHub: @cmykalei" title="GitHub">
           <img className="inline-icon" src="/github-mark.svg" alt="" aria-hidden="true" width={18} height={18} style={{ marginRight: 6 }}/>
           GitHub
-        </a>
 
         <a href="https://instagram.com/cmykalei" target="_blank" rel="noopener noreferrer" aria-label="Instagram: @cmykalei" title="Instagram: @cmykalei">
           <img className="inline-icon" src="/Instagram_Glyph_Black.svg" alt="" aria-hidden="true" width={18} height={18} style={{ marginRight: 6 }}/>
